@@ -1,0 +1,27 @@
+name: delicios_asel_ain_1_24
+description: "A new Flutter project."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/sounds/click.mp3
+    - assets/sounds/6bf632aa59d6f2f.mp3
+    - assets/images/milyi_fon.jpeg
+
+
